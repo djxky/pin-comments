@@ -1,0 +1,18 @@
+<!--
+  pin-comments 接入代码片段
+  使用方法：把以下 5 行（含注释）复制粘贴到目标 HTML 页面 </body> 之前。
+  替换三个占位值后即可生效。
+-->
+
+<!-- pin-comments: 多人评论 -->
+<script>
+  window.PIN_COMMENTS = {
+    url: 'https://YOUR-PROJECT.supabase.co',     // ← Supabase Project URL
+    anonKey: 'YOUR_ANON_PUBLIC_KEY',              // ← Supabase anon public key
+    projectKey: 'your-project-slug'               // ← 同一项目所有页面用同一个值
+    // pageKey: '/custom-page-id',                 // 可选，默认 location.pathname
+    // pageTitle: '页面可读名'                       // 可选，默认 document.title，影响跨页清单展示
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./shared/pin-comments.js"></script>
